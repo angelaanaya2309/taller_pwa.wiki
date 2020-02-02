@@ -1,1 +1,2 @@
-Welcome to the taller1_parte1 wiki!
+# Parte1
+# Parte 2
