@@ -20,4 +20,8 @@ EL codigo se encuentra en glitch Link:
 https://glitch.com/edit/#!/miso-4208-labs-ratp-pwa-6
 
 https://glitch.com/~miso-4208-labs-ratp-pwa-6
+
+## Pantallazos
+
+https://github.com/angelaanaya2309/taller_pwa/tree/master/parte2
  
